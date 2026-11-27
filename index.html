@@ -567,7 +567,7 @@
       }
       if (!hasValidExecUrl()) return;
       try {
-        const res = await fetch(`${APPS_SCRIPT_EXEC_URL}?action=ambilUcapan`);
+        const res = await fetch(`${APPS_SCRIPT_EXEC_URL}?action=getUcapan`);
         const data = await res.json();
         if (Array.isArray(data)) renderGuestMessages(data);
         else if (Array.isArray(data.records)) renderGuestMessages(data.records);
